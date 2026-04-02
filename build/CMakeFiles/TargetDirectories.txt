@@ -1,0 +1,3 @@
+/home/alexr/Documents/C++ Projects/Lists/build/CMakeFiles/Lists.dir
+/home/alexr/Documents/C++ Projects/Lists/build/CMakeFiles/edit_cache.dir
+/home/alexr/Documents/C++ Projects/Lists/build/CMakeFiles/rebuild_cache.dir

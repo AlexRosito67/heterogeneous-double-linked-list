@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/home/alexr/Documents/C++ Projects/Lists/build",
-  "command": "/usr/bin/g++  -I\"/home/alexr/Documents/C++ Projects/Lists/include\" -g -std=gnu++17 -o CMakeFiles/Lists.dir/src/main.cpp.o -c \"/home/alexr/Documents/C++ Projects/Lists/src/main.cpp\"",
-  "file": "/home/alexr/Documents/C++ Projects/Lists/src/main.cpp",
-  "output": "CMakeFiles/Lists.dir/src/main.cpp.o"
-}
-]

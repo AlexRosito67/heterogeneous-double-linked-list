@@ -5,7 +5,12 @@ A heterogeneous doubly linked list implemented in C++17 — no frameworks, no de
 Designed as an educational exercise to demonstrate templates, polymorphism, `dynamic_cast`, and proper memory management in modern C++.
 
 ---
+## Support
 
+If dllist saved you time, consider buying me a coffee ☕
+
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/AlexRosito67)
+---
 ## Why dllist?
 
 Most doubly linked list implementations are homogeneous — every node holds the same type.
@@ -111,14 +116,6 @@ bool operator==(const myStruct &a, const myStruct &b) {
 ## License
 
 Please read LICENSE.md.
-
----
-
-## Support
-
-If dllist saved you time, consider buying me a coffee ☕
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/AlexRosito67)
 
 ---
 
